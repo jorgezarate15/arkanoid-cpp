@@ -1,0 +1,26 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Compilar Raylib",
+      "type": "shell",
+      "command": "g++",
+      "args": [
+        "src/main.cpp",
+        "-o",
+        "arkanoid.exe",
+        "-I./raylib-gl11/include",
+        "-L./raylib-gl11/lib",
+        "-lraylib",
+        "-lopengl32",
+        "-lgdi32",
+        "-lwinmm"
+      ],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": []
+    }
+  ]
+}

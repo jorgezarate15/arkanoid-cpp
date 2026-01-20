@@ -1,0 +1,32 @@
+# Ejecutables
+*.exe
+*.out
+*.app
+
+# Archivos de compilación
+*.o
+*.a
+*.obj
+*.dll
+
+# Archivos de VS Code (opcional, puedes comentar si quieres incluirlos)
+# .vscode/
+
+# Archivos temporales
+*.tmp
+*.temp
+*.log
+
+# Carpetas de build
+build/
+bin/
+obj/
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Archivos de backup
+*.bak
+*~
